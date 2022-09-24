@@ -16,6 +16,7 @@ _Last Updated_ | | R | The date/time when Homebridge UPS last polled the UPS dev
 _Mute_ | `ups.beeper.status` | RW | Whether the audible alarm is disabled or muted.
 _Status Fault_ | `ups.state`<br>`ups.alarm` | R | Whether the UPS device reports an alarm.<br>The alarm message is logged as a warning to the Homebridge log and reported under _Last Event_.
 _Last Event_ | `ups.test.result`<br>`ups.alarm` | R | The last test result and alarm message.<br>Issue _Identify_ from HomeKit to start a quick test.
+_Lock Physical Controls_ | | RW | This dummy characteristic is required for Eve to show history for _On_.
 
 Note that Apple's Home doesn't support all of HomeKit.
 You need another HomeKit app, like [Eve](https://www.evehome.com/en/eve-app),
