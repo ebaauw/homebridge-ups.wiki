@@ -184,8 +184,7 @@ Check _Enable UPS support_, chose your _UPS Type_ (_USB UPS_ in my case), and ch
 
 Next, check _Enable Network UPS Server_.
 This should add a line `LISTEN=0.0.0.0` to `/etc/ups/upsd.conf`, telling `upsd` to accept incoming network connections.
-There's no need to list any servers under _Permitted Synology NAS devices_.
-This is used only when secondary NAS devices are powered by the same UPS device (see the **"Advanced" configuration** in the [NUT Features](https://networkupstools.org/features.html)).
+If Homebridge UPS runs on a different server, add the IP address of that server under _Permitted Synology NAS devices_.
  
 The configuration is in `/etc/ups`.
 It seems that `ups.conf` and upsd.conf` are managed exclusively through the Control Panel; any manual edits are overwritten.
