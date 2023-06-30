@@ -187,7 +187,7 @@ This should add a line `LISTEN=0.0.0.0` to `/etc/ups/upsd.conf`, telling `upsd` 
 If Homebridge UPS runs on a different server, add the IP address of that server under _Permitted Synology NAS devices_.
  
 The configuration is in `/etc/ups`.
-It seems that `ups.conf` and upsd.conf` are managed exclusively through the Control Panel; any manual edits are overwritten.
+It seems that `ups.conf` and `upsd.conf` are managed exclusively through the Control Panel; any manual edits are overwritten.
 `upsd.users` can be edited, configuring a username for Homebridge UPS to control the UPS:
 ```
 [upsadmin]
